@@ -12,6 +12,6 @@ My goal is to try and find a clean and easy way to manage and maintain the javas
 
 I've broken the javascript up into modules. Each module loads via the `jQuery.getScript()`. Asynchronous, but doesn't allow Firebug access. There is a core `bendai.js` file, which initializes the Bendai class and the main bendai object. All of the modules augment this class/object. Until we can formalize some sort of internal documentation system, I will try to document the API here.
 
-* [bendai](API/bendai)
-* [player](API/player)
-* [party](API/party)
+* [[bendai|api-bendai]]
+* [[player|api-player]]
+* [[party|api-party]]
